@@ -1,0 +1,5 @@
+{
+  "name": "Smart Parking AI System",
+  "description": "A production-ready AI-powered parking management and reservation system with real-time simulation, QR ticketing, and Gemini-powered assistant.",
+  "requestFramePermissions": []
+}
